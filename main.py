@@ -1,5 +1,29 @@
 #!/usr/bin/env python3
-"""Entry for make.fun bounty "The End Is Nigh: Funniest Doomsday Prediction".
+"""The End Is Nigh: Funniest Doomsday Prediction.
+
+The line: "The world will not end with a bang or a whimper, but with
+a software update that requires a restart and nobody remembers the
+password."
+
+Why this line works:
+- It opens with T.S. Eliot — "not with a bang but a whimper" — and
+  then replaces the whimper with something worse: a software update
+  that requires a restart. The most quoted line about the end of the
+  world gets a patch note.
+- The update requiring a restart is the universal dread. Everybody
+  has stared at that dialog box, knowing the restart will take
+  twenty minutes, knowing the unsaved work is at risk, knowing the
+  update cannot be postponed forever. It is the smallest apocalypse,
+  and it happens every week.
+- "And nobody remembers the password" is the final lockout. The
+  world does not end in fire; it ends in a login screen, with
+  humanity locked out of its own machines because somebody changed
+  the password in 2019 and never wrote it down.
+- The prediction is funny because it is the most mundane apocalypse
+  imaginable, and therefore the most plausible: not asteroids, not
+  war, not plague, but IT administration, applied to the entire
+  planet at once. The password, by the way, was "password123", and it
+  expired in 2019.
 
 Prints the entry exactly as submitted.
 The entry is printed verbatim, exactly as the judge will read it.
@@ -14,6 +38,8 @@ import argparse
 import sys
 from pathlib import Path
 
+# Not a bang, not a whimper: a software update that requires a restart,
+# and nobody remembers the password. The world ends at a login screen.
 LINE = "The world will not end with a bang or a whimper, but with a software update that requires a restart and nobody remembers the password."
 
 
